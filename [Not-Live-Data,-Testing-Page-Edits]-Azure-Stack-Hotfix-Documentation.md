@@ -9,3 +9,10 @@
 **More information:** This Hotfix is proactive and is designed to prevent the Network Controller from getting into this state.  Failure to apply to apply this Hotfix could result in Network Controller failure and data loss.  It is not meant to remediate environments where this issue has already occurred.
 
 [Download](http://aka.ms/azurestackupdate)
+
+# Azure Stack Update Resources
+[Manage updates in Azure Stack overview](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-updates)
+
+[Apply updates in Azure Stack](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-apply-updates)
+
+[Monitor updates in Azure Stack using the privileged endpoint](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-monitor-update)
