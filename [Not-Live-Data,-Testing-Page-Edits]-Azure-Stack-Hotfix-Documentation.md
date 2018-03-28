@@ -8,7 +8,11 @@
 
 **More information:** This Hotfix is proactive and is designed to prevent the Network Controller from getting into this state.  Failure to apply to apply this Hotfix could result in Network Controller failure and data loss.  It is not meant to remediate environments where this issue has already occurred.
 
-[Download](http://aka.ms/azurestackupdate)
+**Download:**
+* 1711.1
+* 1712.1
+* 1802.1
+* 1803.1
 
 # Azure Stack Update Resources
 [Manage updates in Azure Stack overview](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-updates)
