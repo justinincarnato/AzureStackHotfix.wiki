@@ -8,8 +8,11 @@
 
 **More information:** This Hotfix is proactive and is designed to prevent the Network Controller from getting into this state.  Failure to apply to apply this Hotfix could result in Network Controller failure and data loss.  It is not meant to remediate environments where this issue has already occurred.
 
-**Hotfix package properties:**
+**Hotfix package properties and download:**
+* 1711 (TBD)
+* 1712 (TBD)
 * 1802 (Update name - AzS Hotfix - 1.0.180302.3, Version - 1.0.180302.3, MinVersionRequired - 1.0.180302.1)
+* 1803
 
 # Azure Stack Update Resources
 [Manage updates in Azure Stack overview](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-updates)
