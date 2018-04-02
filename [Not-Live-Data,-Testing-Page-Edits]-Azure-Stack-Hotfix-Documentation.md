@@ -6,7 +6,7 @@
 
 **Cause:** The In-Memory Object Store (IMOS) database, which the Network Controller uses to store it’s state, can grow to a size larger than the memory available to load it.  When this occurs, the Network Controller is unable to start.
 
-**More information:** This Hotfix is proactive and is designed to prevent the Network Controller from getting into this state.  Failure to apply to apply this Hotfix could result in Network Controller failure and data loss.  It is not meant to remediate environments where this issue has already occurred.
+**More information:** This Hotfix is proactive and is designed to prevent the Network Controller from getting into this state.  Failure to apply to apply this Hotfix could result in Network Controller failure and data loss.  It is not meant to remediate environments where this issue has already occurred.  This Hotfix should take a few minutes per physical node to complete.
 
 **Hotfix package properties and download:**
 * 1711 (TBD)
