@@ -12,7 +12,7 @@
 * 1711 (TBD)
 * 1712 (TBD)
 * [1802 Hotfix Download](https://azurestack.azureedge.net/hotfixes/PUPackageHotFix_20180329.1.zip)
-* 1803
+* 1803 (TBD)
 
 # Azure Stack Update Resources
 [Manage updates in Azure Stack overview](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-updates)
