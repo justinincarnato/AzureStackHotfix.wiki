@@ -11,7 +11,7 @@
 **Hotfix package properties and download:**
 * 1711 (TBD)
 * 1712 (TBD)
-* 1802 (Update name - AzS Hotfix - 1.0.180302.3, Version - 1.0.180302.3, MinVersionRequired - 1.0.180302.1)
+* [1802 Hotfix Download](https://azurestack.azureedge.net/hotfixes/PUPackageHotFix_20180329.1.zip)
 * 1803
 
 # Azure Stack Update Resources
